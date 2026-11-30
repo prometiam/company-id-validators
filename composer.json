@@ -1,0 +1,16 @@
+{
+  "name": "prometiam/company-id-validators",
+  "description": "Offline validators for company registration numbers: shape and check digit (NIF/CIF, SIREN, KVK, CNPJ, UEN, EU VAT and more). The PHP port of the npm package prometiam-company-id-validators. No network, no API key.",
+  "type": "library",
+  "license": "MIT",
+  "keywords": ["prometiam", "company-number", "company-registration-number", "validator", "check-digit", "kyb", "nif", "cif", "siren", "vat", "laravel"],
+  "homepage": "https://www.prometiam.com/reference/company-identifiers?utm_source=packagist-validators&utm_medium=package",
+  "authors": [{ "name": "Prometiam", "email": "support@prometiam.com" }],
+  "support": { "email": "support@prometiam.com", "docs": "https://www.prometiam.com/risk-api/docs" },
+  "require": { "php": ">=8.1", "ext-mbstring": "*", "ext-pcre": "*" },
+  "suggest": { "ext-intl": "Full NFKC normalisation for Japanese and Taiwanese numbers typed in full-width characters (without it only the full-width ASCII block is folded)" },
+  "autoload": { "psr-4": { "Prometiam\\CompanyIdValidators\\": "src/" } },
+  "scripts": { "test": "php tests/run.php" },
+  "config": { "sort-packages": true },
+  "minimum-stability": "stable"
+}

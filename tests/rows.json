@@ -1,0 +1,473 @@
+{
+  "updated": "2026-11-04",
+  "rows": [
+    {
+      "id": "es-nif",
+      "country_code": "ES",
+      "check_digit": "enforced",
+      "example": "A28015865",
+      "normalised_example": "A28015865",
+      "other_accepted": [
+        "A-28015865"
+      ],
+      "near_miss": "A28015866"
+    },
+    {
+      "id": "fr-siren",
+      "country_code": "FR",
+      "check_digit": "enforced",
+      "example": "552032534",
+      "normalised_example": "552032534",
+      "other_accepted": [
+        "552 032 534"
+      ],
+      "near_miss": "552032535"
+    },
+    {
+      "id": "fr-siret",
+      "country_code": "FR",
+      "check_digit": "enforced",
+      "example": "55203253400646",
+      "normalised_example": "55203253400646",
+      "other_accepted": [
+        "552 032 534 00646"
+      ],
+      "near_miss": "55203253400647"
+    },
+    {
+      "id": "gb-company",
+      "country_code": "GB",
+      "check_digit": "none",
+      "example": "00445790",
+      "normalised_example": "00445790",
+      "other_accepted": [
+        "SC095237"
+      ],
+      "near_miss": null
+    },
+    {
+      "id": "ie-cro",
+      "country_code": "IE",
+      "check_digit": "none",
+      "example": "100416",
+      "normalised_example": "100416",
+      "other_accepted": [],
+      "near_miss": null
+    },
+    {
+      "id": "pl-nip",
+      "country_code": "PL",
+      "check_digit": "enforced",
+      "example": "7740001454",
+      "normalised_example": "7740001454",
+      "other_accepted": [
+        "774-000-14-54"
+      ],
+      "near_miss": "7740001455"
+    },
+    {
+      "id": "pl-regon",
+      "country_code": "PL",
+      "check_digit": "enforced",
+      "example": "610188201",
+      "normalised_example": "610188201",
+      "other_accepted": [],
+      "near_miss": "610188202"
+    },
+    {
+      "id": "no-orgnr",
+      "country_code": "NO",
+      "check_digit": "enforced",
+      "example": "923609016",
+      "normalised_example": "923609016",
+      "other_accepted": [
+        "923 609 016"
+      ],
+      "near_miss": "923609017"
+    },
+    {
+      "id": "fi-ytunnus",
+      "country_code": "FI",
+      "check_digit": "enforced",
+      "example": "0112038-9",
+      "normalised_example": "0112038-9",
+      "other_accepted": [
+        "01120389",
+        "112038-9"
+      ],
+      "near_miss": "0112038-8"
+    },
+    {
+      "id": "se-orgnr",
+      "country_code": "SE",
+      "check_digit": "enforced",
+      "example": "556012-5790",
+      "normalised_example": "556012-5790",
+      "other_accepted": [
+        "5560125790"
+      ],
+      "near_miss": "556012-5791"
+    },
+    {
+      "id": "hr-mbs",
+      "country_code": "HR",
+      "check_digit": "advisory",
+      "example": "080000604",
+      "normalised_example": "080000604",
+      "other_accepted": [
+        "80000604"
+      ],
+      "near_miss": "080000605"
+    },
+    {
+      "id": "hr-oib",
+      "country_code": "HR",
+      "check_digit": "enforced",
+      "example": "27759560625",
+      "normalised_example": "27759560625",
+      "other_accepted": [],
+      "near_miss": "27759560626"
+    },
+    {
+      "id": "be-enterprise",
+      "country_code": "BE",
+      "check_digit": "enforced",
+      "example": "0417.497.106",
+      "normalised_example": "0417.497.106",
+      "other_accepted": [
+        "0417497106",
+        "417497106"
+      ],
+      "near_miss": "0417.497.107"
+    },
+    {
+      "id": "dk-cvr",
+      "country_code": "DK",
+      "check_digit": "advisory",
+      "example": "24256790",
+      "normalised_example": "24256790",
+      "other_accepted": [
+        "24 25 67 90"
+      ],
+      "near_miss": "24256791"
+    },
+    {
+      "id": "ee-registry-code",
+      "country_code": "EE",
+      "check_digit": "enforced",
+      "example": "10060701",
+      "normalised_example": "10060701",
+      "other_accepted": [
+        "1006 0701"
+      ],
+      "near_miss": "10060702"
+    },
+    {
+      "id": "sk-ico",
+      "country_code": "SK",
+      "check_digit": "advisory",
+      "example": "35763469",
+      "normalised_example": "35763469",
+      "other_accepted": [
+        "151653"
+      ],
+      "near_miss": "35763460"
+    },
+    {
+      "id": "ch-uid",
+      "country_code": "CH",
+      "check_digit": "enforced",
+      "example": "CHE-103.867.266",
+      "normalised_example": "CHE103867266",
+      "other_accepted": [
+        "CHE-103.867.266 MWST",
+        "CHE103867266"
+      ],
+      "near_miss": "CHE-103.867.267"
+    },
+    {
+      "id": "lv-regcode",
+      "country_code": "LV",
+      "check_digit": "enforced",
+      "example": "40003032949",
+      "normalised_example": "40003032949",
+      "other_accepted": [
+        "LV40003032949"
+      ],
+      "near_miss": "40003032940"
+    },
+    {
+      "id": "cy-number",
+      "country_code": "CY",
+      "check_digit": "none",
+      "example": "HE165",
+      "normalised_example": "HE165",
+      "other_accepted": [
+        "165",
+        "AE3834"
+      ],
+      "near_miss": null
+    },
+    {
+      "id": "mt-number",
+      "country_code": "MT",
+      "check_digit": "none",
+      "example": "C 51037",
+      "normalised_example": "C 51037",
+      "other_accepted": [
+        "c51037",
+        "MT C 51037"
+      ],
+      "near_miss": null
+    },
+    {
+      "id": "ro-cui",
+      "country_code": "RO",
+      "check_digit": "advisory",
+      "example": "5022670",
+      "normalised_example": "5022670",
+      "other_accepted": [
+        "RO5022670"
+      ],
+      "near_miss": "5022671"
+    },
+    {
+      "id": "us-number",
+      "country_code": "US",
+      "check_digit": "none",
+      "example": "NY-4424185",
+      "normalised_example": "NY-4424185",
+      "other_accepted": [
+        "ny 4424185",
+        "CIK-0000320193"
+      ],
+      "near_miss": null
+    },
+    {
+      "id": "lt-code",
+      "country_code": "LT",
+      "check_digit": "enforced",
+      "example": "110053842",
+      "normalised_example": "110053842",
+      "other_accepted": [],
+      "near_miss": "110053843"
+    },
+    {
+      "id": "ca-corporation",
+      "country_code": "CA",
+      "check_digit": "advisory",
+      "example": "426160-7",
+      "normalised_example": "426160-7",
+      "other_accepted": [
+        "4261607",
+        "#4261607"
+      ],
+      "near_miss": "426160-8"
+    },
+    {
+      "id": "au-acn",
+      "country_code": "AU",
+      "check_digit": "enforced",
+      "example": "004 028 077",
+      "normalised_example": "004 028 077",
+      "other_accepted": [
+        "004028077",
+        "ACN 004 028 077"
+      ],
+      "near_miss": "004 028 078"
+    },
+    {
+      "id": "au-abn",
+      "country_code": "AU",
+      "check_digit": "enforced",
+      "example": "49004028077",
+      "normalised_example": "49004028077",
+      "other_accepted": [
+        "49 004 028 077",
+        "ABN 49004028077"
+      ],
+      "near_miss": "49004028078"
+    },
+    {
+      "id": "jp-corporate-number",
+      "country_code": "JP",
+      "check_digit": "enforced",
+      "example": "1180301018771",
+      "normalised_example": "1180301018771",
+      "other_accepted": [
+        "T1180301018771"
+      ],
+      "near_miss": "1180301018772"
+    },
+    {
+      "id": "il-company",
+      "country_code": "IL",
+      "check_digit": "advisory",
+      "example": "520013954",
+      "normalised_example": "520013954",
+      "other_accepted": [
+        "ח.פ. 520013954"
+      ],
+      "near_miss": "520013955"
+    },
+    {
+      "id": "br-cnpj",
+      "country_code": "BR",
+      "check_digit": "enforced",
+      "example": "33.000.167/0001-01",
+      "normalised_example": "33000167000101",
+      "other_accepted": [
+        "33000167000101"
+      ],
+      "near_miss": "33.000.167/0001-02"
+    },
+    {
+      "id": "ar-cuit",
+      "country_code": "AR",
+      "check_digit": "enforced",
+      "example": "30-70308853-4",
+      "normalised_example": "30-70308853-4",
+      "other_accepted": [
+        "30703088534",
+        "CUIT 30-70308853-4"
+      ],
+      "near_miss": "30-70308853-5"
+    },
+    {
+      "id": "ua-edrpou",
+      "country_code": "UA",
+      "check_digit": "advisory",
+      "example": "21673832",
+      "normalised_example": "21673832",
+      "other_accepted": [
+        "UA21673832"
+      ],
+      "near_miss": "21673833"
+    },
+    {
+      "id": "rs-mb",
+      "country_code": "RS",
+      "check_digit": "enforced",
+      "example": "17204106",
+      "normalised_example": "17204106",
+      "other_accepted": [
+        "17-204-106"
+      ],
+      "near_miss": "17204107"
+    },
+    {
+      "id": "si-ms",
+      "country_code": "SI",
+      "check_digit": "advisory",
+      "example": "5043611000",
+      "normalised_example": "5043611000",
+      "other_accepted": [
+        "5043611",
+        "5043 611 000"
+      ],
+      "near_miss": "5043612000"
+    },
+    {
+      "id": "ec-ruc",
+      "country_code": "EC",
+      "check_digit": "advisory",
+      "example": "0990023549001",
+      "normalised_example": "0990023549001",
+      "other_accepted": [
+        "990023549001"
+      ],
+      "near_miss": "0990023548001"
+    },
+    {
+      "id": "cl-rut",
+      "country_code": "CL",
+      "check_digit": "enforced",
+      "example": "76286049-K",
+      "normalised_example": "76286049-K",
+      "other_accepted": [
+        "76.286.049-K",
+        "76286049K",
+        "RUT 76286049-k"
+      ],
+      "near_miss": "76286049-0"
+    },
+    {
+      "id": "co-nit",
+      "country_code": "CO",
+      "check_digit": "enforced",
+      "example": "900843898-9",
+      "normalised_example": "900843898-9",
+      "other_accepted": [
+        "900843898",
+        "NIT 900843898-9"
+      ],
+      "near_miss": "900843898-8"
+    },
+    {
+      "id": "sg-uen",
+      "country_code": "SG",
+      "check_digit": "enforced",
+      "example": "196800306E",
+      "normalised_example": "196800306E",
+      "other_accepted": [
+        "T08LL1267L"
+      ],
+      "near_miss": "196800306F"
+    },
+    {
+      "id": "tw-ubn",
+      "country_code": "TW",
+      "check_digit": "advisory",
+      "example": "22099131",
+      "normalised_example": "22099131",
+      "other_accepted": [
+        "TW22099131"
+      ],
+      "near_miss": "22099132"
+    },
+    {
+      "id": "cz-ico",
+      "country_code": "CZ",
+      "check_digit": "advisory",
+      "example": "45274649",
+      "normalised_example": "45274649",
+      "other_accepted": [
+        "CZ45274649"
+      ],
+      "near_miss": "45274640"
+    },
+    {
+      "id": "de-lei",
+      "country_code": "DE",
+      "check_digit": "enforced",
+      "example": "W38RGI023J3WT1HWRP32",
+      "normalised_example": "W38RGI023J3WT1HWRP32",
+      "other_accepted": [
+        "w38r-gi02-3j3w-t1hw-rp32"
+      ],
+      "near_miss": "W38RGI023J3WT1HWRP33"
+    },
+    {
+      "id": "nl-kvk",
+      "country_code": "NL",
+      "check_digit": "none",
+      "example": "17085815",
+      "normalised_example": "17085815",
+      "other_accepted": [
+        "04040577"
+      ],
+      "near_miss": null
+    },
+    {
+      "id": "mx-lei",
+      "country_code": "MX",
+      "check_digit": "enforced",
+      "example": "03P54FSI5G2DPST5NZ10",
+      "normalised_example": "03P54FSI5G2DPST5NZ10",
+      "other_accepted": [
+        "03p5-4fsi-5g2d-pst5-nz10"
+      ],
+      "near_miss": "03P54FSI5G2DPST5NZ11"
+    }
+  ]
+}
